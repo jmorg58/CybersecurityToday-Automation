@@ -1,0 +1,25 @@
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    ports:
+      - "5678:5678"
+    environment:
+      - TZ=${TZ:-America/Chicago}
+      - N8N_HOST=localhost
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./data:/data/cybersecurity-today
+
+  episode-worker:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - ./:/app
+      - ./data:/data/cybersecurity-today
+    command: bash -lc "pip install feedparser pyyaml python-dateutil && python src/collector.py && python src/ranker.py && python src/build_episode_packet.py"
+    profiles: ["manual"]
+
+volumes:
+  n8n_data:

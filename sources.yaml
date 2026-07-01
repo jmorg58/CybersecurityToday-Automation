@@ -1,0 +1,52 @@
+# Curated source feeds for Cybersecurity Today.
+# Verify each feed URL before production deployment.
+
+government_advisories:
+  - name: CISA Alerts
+    type: rss
+    url: https://www.cisa.gov/news.xml
+    credibility_weight: 1.0
+  - name: CISA Known Exploited Vulnerabilities
+    type: csv_or_api
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    credibility_weight: 1.0
+  - name: NIST NVD Recent CVEs
+    type: api
+    url: https://services.nvd.nist.gov/rest/json/cves/2.0
+    credibility_weight: 1.0
+
+security_news:
+  - name: The Hacker News
+    type: rss
+    url: https://feeds.feedburner.com/TheHackersNews
+    credibility_weight: 0.85
+  - name: BleepingComputer Security
+    type: rss
+    url: https://www.bleepingcomputer.com/feed/
+    credibility_weight: 0.85
+  - name: SecurityWeek
+    type: rss
+    url: https://www.securityweek.com/feed/
+    credibility_weight: 0.8
+  - name: KrebsOnSecurity
+    type: rss
+    url: https://krebsonsecurity.com/feed/
+    credibility_weight: 0.9
+
+vendor_research:
+  - name: Microsoft Security Blog
+    type: rss
+    url: https://www.microsoft.com/en-us/security/blog/feed/
+    credibility_weight: 0.8
+  - name: Google Cloud Security Blog
+    type: rss
+    url: https://cloud.google.com/blog/products/identity-security/rss
+    credibility_weight: 0.8
+  - name: Palo Alto Unit 42
+    type: rss
+    url: https://unit42.paloaltonetworks.com/feed/
+    credibility_weight: 0.8
+  - name: CrowdStrike Blog
+    type: rss
+    url: https://www.crowdstrike.com/blog/feed/
+    credibility_weight: 0.75

@@ -1,0 +1,21 @@
+show:
+  title: Cybersecurity Today
+  subtitle: The Most Important Cybersecurity Stories from Around the World
+  host_name: Dr. James Morgan
+  tone: professional, objective, calm, fast-paced, credible
+
+video:
+  resolution: 1920x1080
+  fps: 30
+  target_length_minutes: 12
+  intro_seconds: 8
+  outro_seconds: 15
+
+voice:
+  provider: elevenlabs
+  speaking_rate: broadcast_standard
+  pronunciation_notes:
+    CVE: "C-V-E"
+    CISA: "SIS-uh"
+    NIST: "nist"
+    ransomware: "ransomware"

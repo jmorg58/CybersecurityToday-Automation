@@ -1,0 +1,20 @@
+ranking_weights:
+  active_exploitation: 25
+  affects_critical_infrastructure: 20
+  confirmed_government_or_cert_source: 18
+  global_scope: 15
+  high_severity_cve: 12
+  ransomware_or_data_breach: 10
+  major_vendor_patch: 8
+  novel_technique: 8
+  audience_relevance: 10
+  source_credibility: 10
+  duplicate_penalty: -15
+  vendor_marketing_penalty: -20
+
+story_mix:
+  lead_story_count: 1
+  main_story_count: 4
+  quick_hits_count: 5
+  max_vendor_research_items: 2
+  min_government_or_cert_items: 1

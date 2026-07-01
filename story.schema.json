@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cybersecurity Today Story",
+  "type": "object",
+  "required": ["id", "headline", "summary", "source_name", "source_url", "published_at", "credibility", "rank_score"],
+  "properties": {
+    "id": {"type": "string"},
+    "headline": {"type": "string"},
+    "summary": {"type": "string"},
+    "source_name": {"type": "string"},
+    "source_url": {"type": "string"},
+    "published_at": {"type": "string"},
+    "entities": {"type": "array", "items": {"type": "string"}},
+    "cves": {"type": "array", "items": {"type": "string"}},
+    "countries": {"type": "array", "items": {"type": "string"}},
+    "threat_actors": {"type": "array", "items": {"type": "string"}},
+    "credibility": {"type": "number"},
+    "rank_score": {"type": "number"},
+    "fact_flags": {"type": "array", "items": {"type": "string"}}
+  }
+}

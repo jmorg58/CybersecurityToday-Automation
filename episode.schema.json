@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cybersecurity Today Episode",
+  "type": "object",
+  "required": ["episode_date", "rundown", "script", "sources", "youtube"],
+  "properties": {
+    "episode_date": {"type": "string"},
+    "rundown": {"type": "array"},
+    "script": {"type": "string"},
+    "sources": {"type": "array"},
+    "chapters": {"type": "array"},
+    "youtube": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string"},
+        "description": {"type": "string"},
+        "tags": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

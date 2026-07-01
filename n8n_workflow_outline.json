@@ -1,0 +1,23 @@
+{
+  "name": "Cybersecurity Today Daily Production",
+  "status": "starter-outline",
+  "trigger": "Daily Cron at 04:00 America/Chicago",
+  "nodes": [
+    "Cron Trigger",
+    "Run Collector",
+    "Run Ranker",
+    "Build Episode Packet",
+    "Generate Editorial Script",
+    "Fact Check Script",
+    "If Fact Check PASS",
+    "Generate Voice Narration",
+    "Generate Captions",
+    "Create Visual Manifest",
+    "Render Video",
+    "Generate YouTube Metadata",
+    "Upload or Stage Episode",
+    "Write Audit Log",
+    "Send Completion Email"
+  ],
+  "quality_gate": "If fact check returns FAIL, stop and send review alert."
+}
